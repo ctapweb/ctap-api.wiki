@@ -40,6 +40,7 @@ Returns a template the client could fill in to send documents for sentence detec
 Sends documents for language detection.
 
 **Sending one document:**
+
     {
     "collection": {
         "version": "1.0",
