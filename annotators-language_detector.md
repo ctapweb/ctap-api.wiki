@@ -104,3 +104,7 @@ The response looks like:
     }
 
 The last `value` property tells that the document is written in **English (en)**. 
+
+**Sending multiple documents:**
+
+Multiple documents can be sent with the template for language detection in a single request. However, the documents need to be wrapped in a package with archiving tools like Zip or Tar. Furthermore, the documents can be in formats other than plain text, such as PDF and MS word. 
