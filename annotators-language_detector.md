@@ -4,7 +4,7 @@ Detects the language in which the documents are written.
 
 Returns a template the client could fill in to send documents for sentence detection. e.g.
 
-{
+    {
     "collection": {
         "version": "1.0",
         "href": "http://127.0.0.1:8080/annotators/language_detector",
